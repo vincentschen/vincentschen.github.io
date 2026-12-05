@@ -20,7 +20,7 @@ nav a {
   text-decoration: none;
 }
 nav a:hover {
-  color: #3299cc;
+  color: #247ba5;
 }
 nav .sep {
   color: #ccc;
@@ -37,12 +37,12 @@ main h1 {
 .email {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   font-size: 0.85em;
-  color: #888;
+  color: #6f6f6f;
   margin: 0 0 1em;
 }
 
 a {
-  color: #3299cc;
+  color: #247ba5;
   text-decoration: none;
 }
 a:hover {
@@ -75,7 +75,7 @@ h2 {
   font-size: 0.85em;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  color: #888;
+  color: #6f6f6f;
   margin: 3em 0 1em;
   border-bottom: 1px solid #eee;
   padding-bottom: 0.4em;
@@ -99,15 +99,20 @@ h2 {
 .entry .meta {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   font-size: 0.8em;
-  color: #888;
+  color: #6f6f6f;
   margin: 0;
 }
 .entry .meta a {
-  color: #3299cc;
+  color: #247ba5;
 }
 
 @media (max-width: 520px) {
   body { font-size: 16px; padding: 1.5em 1em 3em; }
   nav { font-size: 12px; margin-bottom: 2.5em; }
   nav .sep { padding: 0 0.3em; }
+  nav .research-links {
+    display: block;
+    margin-top: 0.5em;
+  }
+  nav .research-links > .sep:first-child { display: none; }
 }

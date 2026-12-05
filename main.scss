@@ -1,6 +1,6 @@
-$accent: #3299cc;
+$accent: #247ba5;
 $ink: #1a1a1a;
-$muted: #888;
+$muted: #6f6f6f;
 $rule: #eee;
 $mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 $serif: ui-serif, "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
@@ -120,5 +120,10 @@ h2 {
     font-size: 12px;
     margin-bottom: 2.5em;
     .sep { padding: 0 0.3em; }
+    .research-links {
+      display: block;
+      margin-top: 0.5em;
+      > .sep:first-child { display: none; }
+    }
   }
 }
